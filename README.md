@@ -26,6 +26,8 @@ Verwijderen: Windows-instellingen → Apps → "Klastools voor OpenBoard".
 
 Voor ICT-verantwoordelijken: stil installeren met `/VERYSILENT /SUPPRESSMSGBOXES`.
 
+<sub>Linux (Zorin OS, Ubuntu): [Klastools-voor-OpenBoard-Linux.tar.gz](https://github.com/sclarissimo-cmd/klastools-download/releases/latest/download/Klastools-voor-OpenBoard-Linux.tar.gz) – uitpakken en in een terminal `bash installeer.sh`; zie LEESMIJ.txt in het pakket.</sub>
+
 ## De tools
 
 | Tool | Wat | Internet nodig? |

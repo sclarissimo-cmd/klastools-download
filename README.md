@@ -36,7 +36,7 @@ Voor ICT-verantwoordelijken: stil installeren met `/VERYSILENT /SUPPRESSMSGBOXES
 | **Getalbeelden** | Eén of twee eierdozen met bollen in vier kleuren: getallen tot 10, splitsen en de brug over 10. | nee |
 | **Honderdveld** | 10 × 10 met bollen in vier kleuren, een hele rij in één klik, getallen verbergen of los tonen. | nee |
 | **Breuken** | Chocoladerepen of taarten in gelijke stukken, in vier kleuren. Noemer kiezen (ook per reep, om 1/2 en 2/4 te vergelijken); breuk, kommagetal en procent los tonen. | nee |
-| **Klok** | Kloklezen: wijzerklok en digitale klok samen, wijzers slepen of de tijd intikken, de tijd in Vlaamse woorden ("kwart over drie", "vijfentwintig voor vier"), hulp voor/over en 24 uur. | nee |
+| **Klok** | Kloklezen: wijzerklok en digitale klok samen, wijzers slepen of de tijd intikken, korte wijzer rood en lange wijzer blauw, de tijd in Vlaamse woorden ("kwart over drie", "vijfentwintig voor vier"), hulp voor/over en 24 uur. | nee |
 | **Timer** | Aftellen in uren, minuten en seconden, digitaal of als zandloper; geluid aan of uit (bel, schoolbel of ding-dong) als de tijd om is. Ook een stopwatch. | nee |
 | **Geld** | Geldbordje met euromunten en -biljetten: leggen en tellen, een bedrag leggen (met zo weinig mogelijk stukken) en wisselgeld teruggeven; tot € 10, tot € 100 of met centen. | nee |
 | **Geluidsmeter** | Verkeerslicht dat via de microfoon toont hoe luid de klas is (groen, oranje, rood). Jij stelt de grens in; met signaaltje en teller. Heeft een microfoon nodig. | nee |
@@ -44,6 +44,8 @@ Voor ICT-verantwoordelijken: stil installeren met `/VERYSILENT /SUPPRESSMSGBOXES
 | **Splitsmachine** | Getallen tot 10 of tot 20 splitsen met bolletjes of cijfers, stap voor stap of automatisch. Een deel verstoppen en een splitshuis dat zich vult; kleur van de bolletjes instelbaar. | nee |
 | **Groepjesmaker** | De klas in groepjes verdelen met voornamen of klasnummers: kies hoeveel kinderen per groepje, automatisch of zelf verdelen, daarna leerlingen verschuiven of afwezig zetten. De namen blijven in de les, op je eigen computer. | nee |
 | **Getalkaarten** | Kaarten voor duizendtallen, honderdtallen, tientallen en eenheden op elkaar leggen tot één getal (9000 + 800 + 40 + 5 = 9845), of vrij slepen. Willekeurig of zelf gekozen getal, tot 100, 1 000 of 10 000. | nee |
+| **Tafelkaart** | De tafels van vermenigvuldiging tot 10 × 10 in kleur. Rijen, kolommen of vakjes verbergen en tonen, een kader rond een tafel, de gekozen tafels uitgeschreven onderaan. | nee |
+| **Getallenlijn** | Getallenlijn tot 10, 20, 100, 1 000 of 10 000. Punten zetten en sprongen tekenen met +n of −n (bv. de brug over 10), de getallen verbergen. | nee |
 | **Kaart van België** | De provincies in kleur, de provinciehoofdsteden en 16 rivieren. Tik op een provincie, sterretje of rivier om de naam te tonen, of toon alle namen. Laag met de drie gewesten; ook als blinde kaart. Kaartgegevens: Statbel via geoBoundaries en © OpenStreetMap-bijdragers (ODbL). | nee |
 | **Kaart van Europa** | 47 landen en hun hoofdsteden: tik om de naam te tonen, of toon alle namen in één klik. Lagen met de 27 lidstaten van de Europese Unie, de grootste rivieren en gebergten; ook als blinde kaart. Landsgrenzen: Natural Earth. | nee |
 

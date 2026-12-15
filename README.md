@@ -49,12 +49,13 @@ Voor ICT-verantwoordelijken: stil installeren met `/VERYSILENT /SUPPRESSMSGBOXES
 | **Getallenlijn** | Getallenlijn tot 10, 20, 100, 1 000 of 10 000. Punten zetten en sprongen tekenen met +n of −n (bv. de brug over 10), de getallen verbergen. | nee |
 | **Vormen** | Vlakke figuren en ruimtefiguren met hun naam; kies welke er staan. Oefenen: een woord flitst (of blijft staan, met voorlezen) en de klas tikt de juiste figuur aan. | nee |
 | **Plaatsbegrip** | Een mannetje en een kubus: voor, achter, naast, onder en boven. Kies welke begrippen er staan; oefenen met een flitswoord dat ook voorgelezen kan worden. | nee |
+| **Weegschaal** | Balans en keukenweegschaal. Gewichten van 1 g tot 100 kg en voorwerpen (pluim, steen, leeg, half en vol glas ...) vergelijken en wegen, in g, kg of kg en g. Met een geheime doos om te zoeken. | nee |
 | **Kaart van België** | De provincies in kleur, de provinciehoofdsteden en 16 rivieren. Tik op een provincie, sterretje of rivier om de naam te tonen, of toon alle namen. Laag met de drie gewesten; ook als blinde kaart. Kaartgegevens: Statbel via geoBoundaries en © OpenStreetMap-bijdragers (ODbL). | nee |
 | **Kaart van Europa** | 47 landen en hun hoofdsteden: tik om de naam te tonen, of toon alle namen in één klik. Lagen met de 27 lidstaten van de Europese Unie, de grootste rivieren en gebergten; ook als blinde kaart. Landsgrenzen: Natural Earth. | nee |
 
 ## Privacy
 
-Geen namen, accounts of e-mailadressen. Getalbeelden, Honderdveld, Breuken, Klok, Timer, Geld, Geluidsmeter, Letterbord en Splitsmachine sturen niets over het internet. De Geluidsmeter meet alleen hoe luid het is: er wordt niets opgenomen of bewaard.
+Geen namen, accounts of e-mailadressen. Getalbeelden, Honderdveld, Breuken, Klok, Timer, Geld, Geluidsmeter, Letterbord, Splitsmachine en Weegschaal sturen niets over het internet. De Geluidsmeter meet alleen hoe luid het is: er wordt niets opgenomen of bewaard.
 Stemmen stuurt anonieme stemmen via een publieke berichtendienst (HiveMQ); er wordt niets bewaard behalve
 de laatste vraag van een klascode.
 

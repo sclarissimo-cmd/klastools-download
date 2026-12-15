@@ -48,6 +48,7 @@ Voor ICT-verantwoordelijken: stil installeren met `/VERYSILENT /SUPPRESSMSGBOXES
 | **Vergelijken** | Kleiner, groter of gelijk (<, >, =) met getallen, getalbeelden en voorwerpen, ook gemengd. Sleep het teken of de vis die naar het grootste hapt; oefenen met groen voor juist en rood voor fout. | nee |
 | **Getallenlijn** | Getallenlijn tot 10, 20, 100, 1 000 of 10 000. Punten zetten en sprongen tekenen met +n of −n (bv. de brug over 10), de getallen verbergen. | nee |
 | **Vormen** | Vlakke figuren en ruimtefiguren met hun naam; kies welke er staan. Oefenen: een woord flitst (of blijft staan, met voorlezen) en de klas tikt de juiste figuur aan. | nee |
+| **Plaatsbegrip** | Een mannetje en een kubus: voor, achter, naast, onder en boven. Kies welke begrippen er staan; oefenen met een flitswoord dat ook voorgelezen kan worden. | nee |
 | **Kaart van België** | De provincies in kleur, de provinciehoofdsteden en 16 rivieren. Tik op een provincie, sterretje of rivier om de naam te tonen, of toon alle namen. Laag met de drie gewesten; ook als blinde kaart. Kaartgegevens: Statbel via geoBoundaries en © OpenStreetMap-bijdragers (ODbL). | nee |
 | **Kaart van Europa** | 47 landen en hun hoofdsteden: tik om de naam te tonen, of toon alle namen in één klik. Lagen met de 27 lidstaten van de Europese Unie, de grootste rivieren en gebergten; ook als blinde kaart. Landsgrenzen: Natural Earth. | nee |
 
